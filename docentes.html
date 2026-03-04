@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Docentes</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<h2>Gestión de Docentes</h2>
+
+<form id="formDocente">
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="text" id="documento" placeholder="Documento" required>
+    <input type="email" id="correo" placeholder="Correo" required>
+    <button type="submit">Guardar</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Documento</th>
+            <th>Correo</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody id="tablaDocentes"></tbody>
+</table>
+
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Asignaturas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+    <h1>Gestión de Asignaturas</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="docentes.html">Docentes</a>
+        <a href="asignaturas.html">Asignaturas</a>
+        <a href="pqrs.html">PQRS</a>
+    </nav>
+</header>
+
+<section class="contenido">
+
+<form id="formAsignatura">
+    <input type="hidden" id="indiceAsignatura">
+    <input type="text" id="nombreAsignatura" placeholder="Nombre Asignatura" required>
+    <input type="number" id="horas" placeholder="Intensidad Horaria" required>
+    <button type="submit">Guardar</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Horas</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody id="tablaAsignaturas"></tbody>
+</table>
+
+</section>
+
+<script src="js/app.js"></script>
+</body>
+</html>
